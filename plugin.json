@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "clasp",
+  "version": "1.0.4",
+  "description": "Manage authorized Clasp field-service work: customers, requests, jobs, visits, estimates, invoices and customer communications.",
+  "author": {
+    "name": "Clasp",
+    "email": "team@clasp.pro",
+    "url": "https://clasp.pro"
+  },
+  "homepage": "https://clasp.pro",
+  "repository": "https://github.com/giveablu/clasp-ai-plugin",
+  "license": "LicenseRef-Clasp-Proprietary",
+  "keywords": ["clasp", "field-service", "customers", "estimates", "invoices"]
+}
