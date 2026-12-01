@@ -1,4 +1,4 @@
-# Clasp agent plugin
+# Clasp Field Service
 
 This package bundles a field-service skill and the remote Clasp MCP connector.
 It uses the existing Clasp service rather than running a second backend. Each
@@ -15,7 +15,8 @@ the same Clasp service; their transport names follow their respective formats.
 The field-service skill is in `skills/field-service/SKILL.md`.
 
 This repository contains connector configuration, instructions, documentation,
-branding and its packaging script. Clasp's hosted MCP implementation,
+branding and license. Release packaging tools are maintained outside this
+submitted repository. Clasp's hosted MCP implementation,
 application, database and credentials are not included. Clasp authentication
 and workspace permissions still apply. See `LICENSE` for this package's license.
 
@@ -77,7 +78,7 @@ listing goes live.
 
 The same package layout loads in Claude Code with
 `claude --plugin-dir /absolute/path/to/clasp-ai-plugin`. The skill is
-`/clasp:field-service`. Claude Code's loopback OAuth flow needs its own approved
+`/clasp-field-service:field-service`. Claude Code's loopback OAuth flow needs its own approved
 registration; the hosted Claude callback is not a loopback callback. This
 package does not establish Claude Code OAuth compatibility.
 
@@ -109,19 +110,13 @@ plugin can leave its connector connected, so verify both independently.
 Privacy: https://clasp.pro/privacy. Terms: https://clasp.pro/terms.
 Support: https://clasp.pro/support.
 
-## Build
+## Package contents
 
-From this repository, run:
-
-```sh
-python3 scripts/build-plugin.py --output /absolute/path/outside-this-repository
-```
-
-The build includes only the eight named runtime/documentation/asset files;
-it excludes Git history, the build script, local configuration and credentials.
-It writes a ZIP and SHA-256 checksum. The builder checks the endpoint, both
-transport formats, matching manifest versions and archive integrity. Validate
-the root manifests against the official Agent Plugins schemas as part of release
-review, and test authentication and tools in each target platform separately.
+This repository contains eight configuration, documentation, skill, license and
+image files. It needs no local scripts or executable programs. Release ZIPs
+contain those same eight files at the archive root, preserving their paths.
+Validate the root manifests against the official Agent Plugins schemas as part
+of release review, and test authentication and tools in each target platform
+separately.
 
 This package is proprietary Clasp software; see `LICENSE`.
