@@ -2,12 +2,12 @@
   "name": "clasp-field-service",
   "displayName": "Clasp Field Service",
   "description": "Manage authorized Clasp field-service work: customers, requests, jobs, visits, estimates, invoices and customer communications.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "author": {
     "name": "Clasp Field Service",
     "url": "https://clasp.pro"
   },
   "homepage": "https://clasp.pro",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://clasp.pro/privacy"
 }

@@ -55,7 +55,7 @@ If tools disappear, report the time and time zone, grok.com versus Grok Bot,
 and the affected Grok account email privately to support. Never include tokens.
 
 The existing square PNG has an opaque background plate:
-[Clasp logo](https://raw.githubusercontent.com/giveablu/clasp-ai-plugin/main/assets/icon.png).
+[Clasp logo](https://raw.githubusercontent.com/giveablu/clasp-ai-plugin/main/.claude-plugin/icon.png).
 Privacy: https://clasp.pro/privacy. Terms: https://clasp.pro/terms.
 
 The package layouts follow the

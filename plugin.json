@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clasp-field-service",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Manage authorized Clasp field-service work: customers, requests, jobs, visits, estimates, invoices and customer communications.",
   "author": {
     "name": "Clasp Field Service",
