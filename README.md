@@ -1,4 +1,4 @@
-# Clasp Field Service
+# Clasp Pro Field Service
 
 This package bundles a field-service skill and the remote Clasp MCP connector.
 It uses the existing Clasp service rather than running a second backend. Each
@@ -78,7 +78,7 @@ listing goes live.
 
 The same package layout loads in Claude Code with
 `claude --plugin-dir /absolute/path/to/clasp-ai-plugin`. The skill is
-`/clasp-field-service:field-service`. Claude Code's loopback OAuth flow needs its own approved
+`/clasp-pro-field-service:field-service`. Claude Code's loopback OAuth flow needs its own approved
 registration; the hosted Claude callback is not a loopback callback. This
 package does not establish Claude Code OAuth compatibility.
 
