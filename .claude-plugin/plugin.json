@@ -1,10 +1,10 @@
 {
-  "name": "clasp-field-service",
-  "displayName": "Clasp Field Service",
+  "name": "clasp-pro-field-service",
+  "displayName": "Clasp Pro Field Service",
   "description": "Manage authorized Clasp field-service work: customers, requests, jobs, visits, estimates, invoices and customer communications.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "author": {
-    "name": "Clasp Field Service",
+    "name": "Clasp Pro Field Service",
     "url": "https://clasp.pro"
   },
   "homepage": "https://clasp.pro",
